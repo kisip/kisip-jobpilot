@@ -1,10 +1,10 @@
 {
   "status": "Active",
   "automationStatus": "Active",
-  "lastSuccessfulScan": "2026-12-28T22:41:14.506Z",
+  "lastSuccessfulScan": "2026-12-29T07:22:41.308Z",
   "lastFailedScan": "",
-  "lastScan": "2026-12-28T22:41:14.506Z",
-  "nextScan": "2026-12-29T00:17:00.000Z",
+  "lastScan": "2026-12-29T07:22:41.308Z",
+  "nextScan": "2026-12-29T12:17:00.000Z",
   "sourcesChecked": 3,
   "sourceStats": [
     {
@@ -37,11 +37,11 @@
       "normalizedJobs": 40,
       "invalidRejected": 0,
       "unrelatedRejected": 7,
-      "seniorRejected": 18,
-      "experienceRejected": 9,
+      "seniorRejected": 21,
+      "experienceRejected": 7,
       "locationRejected": 0,
       "duplicatesRemoved": 5,
-      "eligibleJobs": 1,
+      "eligibleJobs": 0,
       "errors": []
     },
     {
@@ -51,11 +51,11 @@
       "httpStatus": [
         200
       ],
-      "rawJobs": 85,
-      "normalizedJobs": 85,
+      "rawJobs": 78,
+      "normalizedJobs": 78,
       "invalidRejected": 0,
       "unrelatedRejected": 12,
-      "seniorRejected": 55,
+      "seniorRejected": 48,
       "experienceRejected": 17,
       "locationRejected": 1,
       "duplicatesRemoved": 0,
@@ -63,18 +63,18 @@
       "errors": []
     }
   ],
-  "jobsFetched": 135,
+  "jobsFetched": 128,
   "invalidRejected": 0,
   "unrelatedRejected": 25,
-  "seniorRejected": 74,
-  "experienceRejected": 29,
+  "seniorRejected": 70,
+  "experienceRejected": 27,
   "locationRejected": 1,
   "duplicatesRemoved": 5,
   "newJobs": 0,
   "newJobsAdded": 0,
-  "jobsIndexed": 1,
-  "highMatchJobs": 1,
-  "goodMatches": 1,
+  "jobsIndexed": 0,
+  "highMatchJobs": 0,
+  "goodMatches": 0,
   "excellentMatchJobs": 0,
   "excellentMatches": 0,
   "errors": []
